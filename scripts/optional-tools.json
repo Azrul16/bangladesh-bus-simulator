@@ -1,0 +1,27 @@
+[
+  {
+    "name": "git",
+    "command": "git",
+    "url": "https://github.com/git-for-windows/git/releases/download/v2.54.0.windows.1/MinGit-2.54.0-64-bit.zip",
+    "hash": "04f937e1f0918b17b9be6f2294cb2bb66e96e1d9832d1c298e2de088a1d0e668",
+    "tarArgs": []
+  },
+  {
+    "name": "node",
+    "command": "node",
+    "url": "https://nodejs.org/dist/v24.17.0/node-v24.17.0-win-x64.zip",
+    "hash": "f2aa33b35b75aca5f3f7b85675a6f6423201053e9381911e64961f3bda2528ab",
+    "tarArgs": [
+      "--strip-components",
+      "1"
+    ]
+  },
+  {
+    "name": "codex",
+    "command": "codex",
+    "url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-package-x86_64-pc-windows-msvc.tar.gz",
+    "hash": "d2a45511115ca306fe7827d55e202af3ac25a200962a6ac4cdbb35a621dcfa8b",
+    "archive": "codex.tar.gz",
+    "tarArgs": []
+  }
+]

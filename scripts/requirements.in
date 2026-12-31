@@ -1,0 +1,8 @@
+numpy
+osmium
+pyproj
+shapely
+rasterio
+pyogrio
+opencv-python-headless
+pillow

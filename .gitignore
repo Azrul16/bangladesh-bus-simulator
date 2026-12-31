@@ -1,0 +1,10 @@
+/.cache/
+/tools/
+/builds/
+/game/.godot/
+/game/addons/terrain_3d/
+/data/osm/
+/data/dem/
+/data/boundaries/
+/data/traffic/downloads/
+__pycache__/

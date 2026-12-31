@@ -1,0 +1,54 @@
+[
+  {
+    "name": "uv.zip",
+    "url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-pc-windows-msvc.zip",
+    "hash": "4599e5fcab7f4eb1c1524c2ead0a95f825971b5d32015cdc22477193b4b7e27f",
+    "destination": "tools/uv"
+  },
+  {
+    "name": "godot.zip",
+    "url": "https://github.com/godotengine/godot-builds/releases/download/4.8-stable/Godot_v4.8-stable_win64.exe.zip",
+    "hash": "a7e86c1dcbf8a1846f5f26c3d35a2bdd222459b5fc74c52f13f4422941e38001",
+    "destination": "tools/godot"
+  },
+  {
+    "name": "terrain3d.zip",
+    "url": "https://github.com/TokisanGames/Terrain3D/releases/download/v1.1.0-stable/Terrain3D_v1.1.0-stable.zip",
+    "hash": "51b78bc758f5759cbc8eaaab14e5cf4e8661717e265fdd760f5abf945f15b243",
+    "destination": "game/addons/terrain_3d",
+    "members": [
+      "addons/terrain_3d"
+    ],
+    "subdirectory": "addons/terrain_3d"
+  },
+  {
+    "name": "ffmpeg.zip",
+    "url": "https://github.com/GyanD/codexffmpeg/releases/download/9.1/ffmpeg-9.1-essentials_build.zip",
+    "hash": "b9bbbb3acece000cbeec994f856649354e52c773807841e78908374b24d658fd",
+    "destination": "tools/ffmpeg",
+    "subdirectory": "ffmpeg-9.1-essentials_build"
+  },
+  {
+    "name": "blender.zip",
+    "url": "https://download.blender.org/release/Blender4.5/blender-4.5.9-windows-x64.zip",
+    "hash": "41da973b9bf95bb312cbeff4d1982feb13259b43c821686b9bafea4dfe5477cf",
+    "destination": "tools/blender",
+    "subdirectory": "blender-4.5.9-windows-x64"
+  },
+  {
+    "name": "godot-templates.tpz",
+    "url": "https://downloads.godotengine.org/?version=4.8&flavor=stable&slug=export_templates.tpz&platform=templates",
+    "hash": "b8469c093e25fab3b78c8e3e12474cd962550116ba363eac7bb83adc9c730c78",
+    "destination": "tools/godot/editor_data/export_templates/4.8.stable",
+    "subdirectory": "templates",
+    "members": [
+      "templates/version.txt",
+      "templates/windows_debug_x86_64.exe",
+      "templates/windows_release_x86_64.exe",
+      "templates/windows_debug_x86_64_console.exe",
+      "templates/windows_release_x86_64_console.exe",
+      "templates/linux_debug.x86_64",
+      "templates/linux_release.x86_64"
+    ]
+  }
+]
